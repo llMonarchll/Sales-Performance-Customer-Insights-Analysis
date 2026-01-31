@@ -18,6 +18,10 @@ This project analyzes sales data to understand overall revenue performance, prod
 - Which age groups contribute the most to overall sales?
 
 ---
+## Dashboard Preview
+
+### Overall Dashboard
+![Overall Dashboard](Dashboard/Dashboard.png)
 
 ## Key Insights
 - Total revenue generated during the period was approximately **456K**.
