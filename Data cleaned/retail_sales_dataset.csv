@@ -1,0 +1,1001 @@
+Transaction ID,Customer ID,Gender,Age,Product Category,Quantity,Price per Unit,Total Amount,date cleaned,order month,age group
+1,CUST001,Male,34,Beauty,3,50,150,2023-11-24,11,middle age
+2,CUST002,Female,26,Clothing,2,500,1000,2023-02-27,2,middle age
+3,CUST003,Male,50,Electronics,1,30,30,2023-01-13,1,old
+4,CUST004,Male,37,Clothing,1,500,500,2023-05-21,5,middle age
+5,CUST005,Male,30,Beauty,2,50,100,2023-05-06,5,middle age
+6,CUST006,Female,45,Beauty,1,30,30,2023-04-25,4,old
+7,CUST007,Male,46,Clothing,2,25,50,2023-03-13,3,old
+8,CUST008,Male,30,Electronics,4,25,100,2023-02-22,2,middle age
+9,CUST009,Male,63,Electronics,2,300,600,2023-12-13,12,old
+10,CUST010,Female,52,Clothing,4,50,200,2023-10-07,10,old
+11,CUST011,Male,23,Clothing,2,50,100,2023-02-14,2,middle age
+12,CUST012,Male,35,Beauty,3,25,75,2023-10-30,10,middle age
+13,CUST013,Male,22,Electronics,3,500,1500,2023-08-05,8,middle age
+14,CUST014,Male,64,Clothing,4,30,120,2023-01-17,1,old
+15,CUST015,Female,42,Electronics,4,500,2000,2023-01-16,1,old
+16,CUST016,Male,19,Clothing,3,500,1500,2023-02-17,2,young
+17,CUST017,Female,27,Clothing,4,25,100,2023-04-22,4,middle age
+18,CUST018,Female,47,Electronics,2,25,50,2023-04-30,4,old
+19,CUST019,Female,62,Clothing,2,25,50,2023-09-16,9,old
+20,CUST020,Male,22,Clothing,3,300,900,2023-11-05,11,middle age
+21,CUST021,Female,50,Beauty,1,500,500,2023-01-14,1,old
+22,CUST022,Male,18,Clothing,2,50,100,2023-10-15,10,young
+23,CUST023,Female,35,Clothing,4,30,120,2023-04-12,4,middle age
+24,CUST024,Female,49,Clothing,1,300,300,2023-11-29,11,old
+25,CUST025,Female,64,Beauty,1,50,50,2023-12-26,12,old
+26,CUST026,Female,28,Electronics,2,500,1000,2023-10-07,10,middle age
+27,CUST027,Female,38,Beauty,2,25,50,2023-08-03,8,middle age
+28,CUST028,Female,43,Beauty,1,500,500,2023-04-23,4,old
+29,CUST029,Female,42,Electronics,1,30,30,2023-08-18,8,old
+30,CUST030,Female,39,Beauty,3,300,900,2023-10-29,10,middle age
+31,CUST031,Male,44,Electronics,4,300,1200,2023-05-23,5,old
+32,CUST032,Male,30,Beauty,3,30,90,2023-01-04,1,middle age
+33,CUST033,Female,50,Electronics,2,50,100,2023-03-23,3,old
+34,CUST034,Female,51,Clothing,3,50,150,2023-12-24,12,old
+35,CUST035,Female,58,Beauty,3,300,900,2023-08-05,8,old
+36,CUST036,Male,52,Beauty,3,300,900,2023-06-24,6,old
+37,CUST037,Female,18,Beauty,3,25,75,2023-05-23,5,young
+38,CUST038,Male,38,Beauty,4,50,200,2023-03-21,3,middle age
+39,CUST039,Male,23,Clothing,4,30,120,2023-04-21,4,middle age
+40,CUST040,Male,45,Beauty,1,50,50,2023-06-22,6,old
+41,CUST041,Male,34,Clothing,2,25,50,2023-02-22,2,middle age
+42,CUST042,Male,22,Clothing,3,300,900,2023-02-17,2,middle age
+43,CUST043,Female,48,Clothing,1,300,300,2023-07-14,7,old
+44,CUST044,Female,22,Clothing,1,25,25,2023-02-19,2,middle age
+45,CUST045,Female,55,Electronics,1,30,30,2023-07-03,7,old
+46,CUST046,Female,20,Electronics,4,300,1200,2023-06-26,6,young
+47,CUST047,Female,40,Beauty,3,500,1500,2023-11-06,11,middle age
+48,CUST048,Male,54,Electronics,3,300,900,2023-05-16,5,old
+49,CUST049,Female,54,Electronics,2,500,1000,2023-01-23,1,old
+50,CUST050,Female,27,Beauty,3,25,75,2023-08-24,8,middle age
+51,CUST051,Male,27,Beauty,3,25,75,2023-10-02,10,middle age
+52,CUST052,Female,36,Beauty,1,300,300,2023-03-05,3,middle age
+53,CUST053,Male,34,Electronics,2,50,100,2023-07-13,7,middle age
+54,CUST054,Female,38,Electronics,3,500,1500,2023-02-10,2,middle age
+55,CUST055,Male,31,Beauty,4,30,120,2023-10-10,10,middle age
+56,CUST056,Female,26,Clothing,3,300,900,2023-05-31,5,middle age
+57,CUST057,Female,63,Beauty,1,30,30,2023-11-18,11,old
+58,CUST058,Male,18,Clothing,4,300,1200,2023-11-13,11,young
+59,CUST059,Male,62,Clothing,1,50,50,2023-07-05,7,old
+60,CUST060,Male,30,Beauty,3,50,150,2023-10-23,10,middle age
+61,CUST061,Male,21,Beauty,4,50,200,2023-04-09,4,middle age
+62,CUST062,Male,18,Beauty,2,50,100,2023-12-27,12,young
+63,CUST063,Male,57,Electronics,2,25,50,2023-02-05,2,old
+64,CUST064,Male,49,Clothing,4,25,100,2023-01-24,1,old
+65,CUST065,Male,51,Electronics,4,500,2000,2023-12-05,12,old
+66,CUST066,Female,45,Electronics,1,30,30,2023-04-27,4,old
+67,CUST067,Female,48,Beauty,4,300,1200,2023-05-29,5,old
+68,CUST068,Male,25,Electronics,1,300,300,2023-02-10,2,middle age
+69,CUST069,Female,56,Beauty,3,25,75,2023-04-30,4,old
+70,CUST070,Female,43,Clothing,1,300,300,2023-02-21,2,old
+71,CUST071,Female,51,Beauty,4,25,100,2023-07-14,7,old
+72,CUST072,Female,20,Electronics,4,500,2000,2023-05-23,5,young
+73,CUST073,Male,29,Electronics,3,30,90,2023-08-21,8,middle age
+74,CUST074,Female,18,Beauty,4,500,2000,2023-11-22,11,young
+75,CUST075,Male,61,Beauty,4,50,200,2023-07-06,7,old
+76,CUST076,Female,22,Electronics,2,50,100,2023-03-25,3,middle age
+77,CUST077,Female,47,Clothing,2,50,100,2023-07-09,7,old
+78,CUST078,Female,47,Clothing,3,500,1500,2023-07-01,7,old
+79,CUST079,Male,34,Beauty,1,300,300,2023-04-18,4,middle age
+80,CUST080,Female,64,Clothing,2,30,60,2023-12-10,12,old
+81,CUST081,Male,40,Electronics,1,50,50,2023-05-17,5,middle age
+82,CUST082,Female,32,Beauty,4,50,200,2023-12-26,12,middle age
+83,CUST083,Male,54,Electronics,2,50,100,2023-12-16,12,old
+84,CUST084,Female,38,Electronics,3,30,90,2023-11-28,11,middle age
+85,CUST085,Male,31,Clothing,3,50,150,2023-02-06,2,middle age
+86,CUST086,Male,19,Beauty,3,30,90,2023-11-08,11,young
+87,CUST087,Female,28,Beauty,2,50,100,2023-11-22,11,middle age
+88,CUST088,Male,56,Clothing,1,500,500,2023-03-29,3,old
+89,CUST089,Female,55,Electronics,4,500,2000,2023-10-01,10,old
+90,CUST090,Female,51,Electronics,1,30,30,2023-05-06,5,old
+91,CUST091,Female,55,Electronics,1,500,500,2023-03-25,3,old
+92,CUST092,Female,51,Electronics,4,30,120,2023-08-25,8,old
+93,CUST093,Female,35,Beauty,4,500,2000,2023-07-14,7,middle age
+94,CUST094,Female,47,Beauty,2,500,1000,2023-05-19,5,old
+95,CUST095,Female,32,Clothing,2,30,60,2023-11-24,11,middle age
+96,CUST096,Female,44,Clothing,2,300,600,2023-12-19,12,old
+97,CUST097,Female,51,Beauty,2,500,1000,2023-10-13,10,old
+98,CUST098,Female,55,Beauty,2,50,100,2023-04-23,4,old
+99,CUST099,Female,50,Electronics,4,300,1200,2023-12-17,12,old
+100,CUST100,Male,41,Electronics,1,30,30,2023-06-16,6,old
+101,CUST101,Male,32,Clothing,2,300,600,2023-01-29,1,middle age
+102,CUST102,Female,47,Beauty,2,25,50,2023-04-28,4,old
+103,CUST103,Female,59,Clothing,1,25,25,2023-01-17,1,old
+104,CUST104,Female,34,Beauty,2,500,1000,2023-06-11,6,middle age
+105,CUST105,Female,22,Electronics,1,500,500,2023-07-25,7,middle age
+106,CUST106,Female,46,Clothing,1,50,50,2023-05-18,5,old
+107,CUST107,Female,21,Clothing,4,300,1200,2023-02-03,2,middle age
+108,CUST108,Female,27,Beauty,3,25,75,2023-04-19,4,middle age
+109,CUST109,Female,34,Electronics,4,500,2000,2023-10-18,10,middle age
+110,CUST110,Male,27,Clothing,3,300,900,2023-06-11,6,middle age
+111,CUST111,Female,34,Electronics,3,500,1500,2023-04-19,4,middle age
+112,CUST112,Male,37,Clothing,3,500,1500,2023-12-02,12,middle age
+113,CUST113,Female,41,Electronics,2,25,50,2023-09-13,9,old
+114,CUST114,Female,22,Beauty,4,25,100,2023-07-22,7,middle age
+115,CUST115,Male,51,Clothing,3,500,1500,2023-11-26,11,old
+116,CUST116,Female,23,Clothing,1,30,30,2023-08-23,8,middle age
+117,CUST117,Male,19,Electronics,2,500,1000,2023-03-15,3,young
+118,CUST118,Female,30,Electronics,4,500,2000,2023-05-16,5,middle age
+119,CUST119,Female,60,Clothing,3,50,150,2023-03-13,3,old
+120,CUST120,Male,60,Beauty,1,50,50,2023-05-07,5,old
+121,CUST121,Female,28,Electronics,4,50,200,2023-10-15,10,middle age
+122,CUST122,Male,64,Electronics,4,30,120,2023-10-03,10,old
+123,CUST123,Female,40,Electronics,2,30,60,2023-05-15,5,middle age
+124,CUST124,Male,33,Clothing,4,500,2000,2023-10-27,10,middle age
+125,CUST125,Male,48,Clothing,2,50,100,2023-08-08,8,old
+126,CUST126,Female,28,Clothing,3,30,90,2023-10-26,10,middle age
+127,CUST127,Female,33,Clothing,2,25,50,2023-07-24,7,middle age
+128,CUST128,Male,25,Beauty,1,500,500,2023-07-05,7,middle age
+129,CUST129,Female,21,Beauty,2,300,600,2023-04-23,4,middle age
+130,CUST130,Female,57,Clothing,1,500,500,2023-03-12,3,old
+131,CUST131,Female,21,Beauty,2,300,600,2023-09-18,9,middle age
+132,CUST132,Male,42,Electronics,4,50,200,2023-09-10,9,old
+133,CUST133,Male,20,Electronics,3,300,900,2023-02-16,2,young
+134,CUST134,Male,49,Electronics,1,50,50,2023-01-25,1,old
+135,CUST135,Male,20,Clothing,2,25,50,2023-02-26,2,young
+136,CUST136,Male,44,Electronics,2,300,600,2023-03-20,3,old
+137,CUST137,Male,46,Beauty,2,500,1000,2023-11-18,11,old
+138,CUST138,Male,49,Clothing,4,50,200,2023-03-23,3,old
+139,CUST139,Male,36,Beauty,4,500,2000,2023-12-15,12,middle age
+140,CUST140,Male,38,Electronics,1,30,30,2023-08-05,8,middle age
+141,CUST141,Female,22,Electronics,1,50,50,2023-11-02,11,middle age
+142,CUST142,Male,35,Electronics,4,300,1200,2023-02-02,2,middle age
+143,CUST143,Female,45,Clothing,1,50,50,2023-07-17,7,old
+144,CUST144,Female,59,Beauty,3,500,1500,2023-07-15,7,old
+145,CUST145,Female,39,Clothing,3,25,75,2023-11-02,11,middle age
+146,CUST146,Male,38,Clothing,4,50,200,2023-08-28,8,middle age
+147,CUST147,Male,23,Electronics,1,300,300,2023-09-28,9,middle age
+148,CUST148,Male,18,Clothing,2,30,60,2023-05-09,5,young
+149,CUST149,Male,22,Clothing,3,25,75,2023-10-11,10,middle age
+150,CUST150,Female,58,Electronics,4,30,120,2023-01-06,1,old
+151,CUST151,Male,29,Clothing,1,50,50,2023-12-15,12,middle age
+152,CUST152,Male,43,Electronics,4,500,2000,2023-02-28,2,old
+153,CUST153,Male,63,Electronics,2,500,1000,2023-12-16,12,old
+154,CUST154,Male,51,Electronics,3,300,900,2023-10-02,10,old
+155,CUST155,Male,31,Electronics,4,500,2000,2023-05-17,5,middle age
+156,CUST156,Female,43,Clothing,4,25,100,2023-11-25,11,old
+157,CUST157,Male,62,Electronics,4,500,2000,2023-06-24,6,old
+158,CUST158,Female,44,Electronics,2,300,600,2023-02-27,2,old
+159,CUST159,Male,26,Clothing,4,50,200,2023-05-31,5,middle age
+160,CUST160,Female,43,Clothing,2,50,100,2023-08-11,8,old
+161,CUST161,Male,64,Beauty,2,500,1000,2023-03-22,3,old
+162,CUST162,Male,39,Clothing,2,30,60,2023-08-21,8,middle age
+163,CUST163,Female,64,Clothing,3,50,150,2023-01-02,1,old
+164,CUST164,Female,47,Beauty,3,500,1500,2023-05-15,5,old
+165,CUST165,Female,60,Clothing,4,300,1200,2023-09-14,9,old
+166,CUST166,Male,34,Clothing,4,500,2000,2023-04-02,4,middle age
+167,CUST167,Female,43,Clothing,3,50,150,2023-09-17,9,old
+168,CUST168,Male,53,Clothing,1,300,300,2023-02-24,2,old
+169,CUST169,Male,18,Beauty,3,500,1500,2023-11-17,11,young
+170,CUST170,Female,25,Clothing,2,25,50,2023-06-02,6,middle age
+171,CUST171,Female,52,Clothing,3,300,900,2023-11-24,11,old
+172,CUST172,Male,32,Beauty,2,25,50,2023-09-17,9,middle age
+173,CUST173,Male,64,Electronics,4,30,120,2023-11-08,11,old
+174,CUST174,Female,39,Beauty,1,300,300,2023-04-12,4,middle age
+175,CUST175,Female,31,Electronics,4,25,100,2023-03-20,3,middle age
+176,CUST176,Female,43,Beauty,2,50,100,2023-07-11,7,old
+177,CUST177,Male,45,Beauty,2,50,100,2023-03-24,3,old
+178,CUST178,Male,40,Clothing,2,30,60,2023-10-04,10,middle age
+179,CUST179,Male,31,Electronics,1,300,300,2023-09-29,9,middle age
+180,CUST180,Male,41,Clothing,3,300,900,2023-01-01,1,old
+181,CUST181,Male,19,Electronics,4,300,1200,2023-11-03,11,young
+182,CUST182,Male,62,Beauty,4,30,120,2023-06-15,6,old
+183,CUST183,Female,43,Beauty,3,300,900,2023-09-08,9,old
+184,CUST184,Male,31,Electronics,4,50,200,2023-01-10,1,middle age
+185,CUST185,Male,24,Clothing,1,25,25,2023-02-27,2,middle age
+186,CUST186,Male,20,Clothing,4,50,200,2023-07-05,7,young
+187,CUST187,Female,64,Clothing,2,50,100,2023-06-07,6,old
+188,CUST188,Male,40,Clothing,3,25,75,2023-05-03,5,middle age
+189,CUST189,Male,63,Beauty,1,50,50,2023-01-30,1,old
+190,CUST190,Female,60,Beauty,3,30,90,2023-05-04,5,old
+191,CUST191,Male,64,Beauty,1,25,25,2023-10-18,10,old
+192,CUST192,Male,62,Beauty,2,50,100,2023-02-10,2,old
+193,CUST193,Male,35,Beauty,3,500,1500,2023-02-13,2,middle age
+194,CUST194,Male,55,Clothing,4,50,200,2023-09-06,9,old
+195,CUST195,Male,52,Clothing,1,30,30,2023-02-05,2,old
+196,CUST196,Female,32,Clothing,3,300,900,2023-09-30,9,middle age
+197,CUST197,Female,42,Clothing,4,50,200,2023-03-06,3,old
+198,CUST198,Female,54,Beauty,3,300,900,2023-03-07,3,old
+199,CUST199,Male,45,Beauty,3,500,1500,2023-12-04,12,old
+200,CUST200,Male,27,Beauty,3,50,150,2023-09-01,9,middle age
+201,CUST201,Male,56,Electronics,1,25,25,2023-10-09,10,old
+202,CUST202,Female,34,Clothing,4,300,1200,2023-03-26,3,middle age
+203,CUST203,Male,56,Clothing,2,500,1000,2023-05-16,5,old
+204,CUST204,Male,39,Beauty,1,25,25,2023-09-28,9,middle age
+205,CUST205,Female,43,Clothing,1,25,25,2023-11-07,11,old
+206,CUST206,Male,61,Clothing,1,25,25,2023-08-05,8,old
+207,CUST207,Female,42,Beauty,2,25,50,2023-04-19,4,old
+208,CUST208,Female,34,Electronics,4,50,200,2023-10-04,10,middle age
+209,CUST209,Female,30,Electronics,4,50,200,2023-12-20,12,middle age
+210,CUST210,Male,37,Electronics,4,50,200,2023-04-13,4,middle age
+211,CUST211,Male,42,Beauty,3,500,1500,2024-01-01,1,old
+212,CUST212,Male,21,Clothing,3,500,1500,2023-06-09,6,middle age
+213,CUST213,Male,27,Beauty,3,500,1500,2023-07-24,7,middle age
+214,CUST214,Male,20,Beauty,2,30,60,2023-12-10,12,young
+215,CUST215,Male,58,Clothing,3,500,1500,2023-11-29,11,old
+216,CUST216,Male,62,Electronics,2,50,100,2023-07-11,7,old
+217,CUST217,Female,35,Electronics,4,50,200,2023-08-13,8,middle age
+218,CUST218,Male,64,Beauty,3,30,90,2023-09-22,9,old
+219,CUST219,Female,53,Electronics,3,30,90,2023-08-20,8,old
+220,CUST220,Male,64,Beauty,1,500,500,2023-03-03,3,old
+221,CUST221,Male,39,Beauty,2,300,600,2023-05-07,5,middle age
+222,CUST222,Male,51,Clothing,4,30,120,2023-04-26,4,old
+223,CUST223,Female,64,Clothing,1,25,25,2023-02-02,2,old
+224,CUST224,Female,25,Clothing,1,50,50,2023-06-23,6,middle age
+225,CUST225,Female,57,Beauty,4,25,100,2023-01-11,1,old
+226,CUST226,Female,61,Clothing,1,50,50,2023-10-29,10,old
+227,CUST227,Male,36,Electronics,2,50,100,2023-10-11,10,middle age
+228,CUST228,Female,59,Electronics,2,30,60,2023-04-28,4,old
+229,CUST229,Male,58,Beauty,3,30,90,2023-10-29,10,old
+230,CUST230,Male,54,Beauty,1,25,25,2023-04-23,4,old
+231,CUST231,Female,23,Clothing,3,50,150,2023-01-04,1,middle age
+232,CUST232,Female,43,Beauty,1,25,25,2023-02-06,2,old
+233,CUST233,Female,51,Beauty,2,300,600,2023-12-29,12,old
+234,CUST234,Female,62,Electronics,2,25,50,2023-11-20,11,old
+235,CUST235,Female,23,Electronics,2,500,1000,2023-01-31,1,middle age
+236,CUST236,Female,54,Clothing,1,25,25,2023-04-28,4,old
+237,CUST237,Female,50,Beauty,2,500,1000,2023-02-04,2,old
+238,CUST238,Female,39,Beauty,1,500,500,2023-01-17,1,middle age
+239,CUST239,Male,38,Electronics,3,500,1500,2023-06-19,6,middle age
+240,CUST240,Female,23,Beauty,1,300,300,2023-02-06,2,middle age
+241,CUST241,Female,23,Electronics,3,25,75,2023-09-21,9,middle age
+242,CUST242,Male,21,Clothing,1,25,25,2023-05-02,5,middle age
+243,CUST243,Female,47,Electronics,3,300,900,2023-05-23,5,old
+244,CUST244,Male,28,Beauty,2,50,100,2023-12-09,12,middle age
+245,CUST245,Male,47,Clothing,3,30,90,2023-09-06,9,old
+246,CUST246,Female,48,Electronics,2,25,50,2023-04-20,4,old
+247,CUST247,Male,41,Electronics,2,30,60,2023-10-04,10,old
+248,CUST248,Male,26,Clothing,3,300,900,2023-03-09,3,middle age
+249,CUST249,Male,20,Clothing,1,50,50,2023-10-20,10,young
+250,CUST250,Male,48,Electronics,1,50,50,2023-10-23,10,old
+251,CUST251,Female,57,Beauty,4,50,200,2023-08-31,8,old
+252,CUST252,Male,54,Electronics,1,300,300,2023-05-05,5,old
+253,CUST253,Female,53,Clothing,4,500,2000,2023-08-31,8,old
+254,CUST254,Male,41,Electronics,1,500,500,2023-07-28,7,old
+255,CUST255,Male,48,Clothing,1,30,30,2023-04-08,4,old
+256,CUST256,Male,23,Clothing,2,500,1000,2023-02-18,2,middle age
+257,CUST257,Male,19,Beauty,4,500,2000,2023-02-19,2,young
+258,CUST258,Female,37,Clothing,1,50,50,2023-12-04,12,middle age
+259,CUST259,Female,45,Clothing,4,50,200,2023-08-09,8,old
+260,CUST260,Male,28,Beauty,2,30,60,2023-07-01,7,middle age
+261,CUST261,Male,21,Clothing,2,25,50,2023-08-05,8,middle age
+262,CUST262,Female,32,Beauty,4,30,120,2023-07-30,7,middle age
+263,CUST263,Male,23,Beauty,2,30,60,2023-08-28,8,middle age
+264,CUST264,Male,47,Clothing,3,300,900,2023-01-28,1,old
+265,CUST265,Male,55,Clothing,3,300,900,2023-12-11,12,old
+266,CUST266,Female,19,Electronics,2,30,60,2023-12-01,12,young
+267,CUST267,Female,32,Beauty,3,30,90,2023-11-27,11,middle age
+268,CUST268,Female,28,Electronics,1,30,30,2023-02-20,2,middle age
+269,CUST269,Male,25,Clothing,4,500,2000,2023-02-01,2,middle age
+270,CUST270,Male,43,Electronics,1,300,300,2023-07-26,7,old
+271,CUST271,Female,62,Beauty,4,30,120,2023-06-23,6,old
+272,CUST272,Female,61,Electronics,2,50,100,2023-02-25,2,old
+273,CUST273,Female,22,Beauty,1,50,50,2023-05-08,5,middle age
+274,CUST274,Female,23,Clothing,2,500,1000,2023-04-09,4,middle age
+275,CUST275,Male,43,Clothing,2,500,1000,2023-04-08,4,old
+276,CUST276,Female,21,Beauty,4,25,100,2023-10-02,10,middle age
+277,CUST277,Male,36,Clothing,4,25,100,2023-08-18,8,middle age
+278,CUST278,Female,37,Clothing,4,25,100,2023-03-13,3,middle age
+279,CUST279,Male,50,Clothing,1,500,500,2023-08-05,8,old
+280,CUST280,Female,37,Clothing,3,500,1500,2023-04-04,4,middle age
+281,CUST281,Female,29,Beauty,4,500,2000,2023-05-23,5,middle age
+282,CUST282,Female,64,Electronics,4,50,200,2023-08-25,8,old
+283,CUST283,Female,18,Electronics,1,500,500,2023-05-08,5,young
+284,CUST284,Male,43,Clothing,4,50,200,2023-02-08,2,old
+285,CUST285,Female,31,Electronics,1,25,25,2023-08-15,8,middle age
+286,CUST286,Male,55,Electronics,2,25,50,2023-10-09,10,old
+287,CUST287,Male,54,Clothing,4,25,100,2023-02-20,2,old
+288,CUST288,Male,28,Clothing,4,30,120,2023-01-26,1,middle age
+289,CUST289,Male,53,Electronics,2,30,60,2023-11-30,11,old
+290,CUST290,Female,30,Beauty,2,300,600,2023-10-04,10,middle age
+291,CUST291,Male,60,Clothing,2,300,600,2023-01-08,1,old
+292,CUST292,Male,20,Beauty,4,300,1200,2023-02-17,2,young
+293,CUST293,Male,50,Electronics,3,30,90,2023-05-02,5,old
+294,CUST294,Female,23,Clothing,3,30,90,2023-03-27,3,middle age
+295,CUST295,Female,27,Beauty,3,300,900,2023-07-28,7,middle age
+296,CUST296,Female,22,Clothing,4,300,1200,2023-09-06,9,middle age
+297,CUST297,Female,40,Electronics,2,500,1000,2023-09-04,9,middle age
+298,CUST298,Male,27,Beauty,4,300,1200,2023-04-20,4,middle age
+299,CUST299,Male,61,Electronics,2,500,1000,2023-07-25,7,old
+300,CUST300,Female,19,Electronics,4,50,200,2023-01-31,1,young
+301,CUST301,Male,30,Clothing,4,30,120,2023-03-26,3,middle age
+302,CUST302,Male,57,Beauty,2,300,600,2023-07-14,7,old
+303,CUST303,Male,19,Electronics,3,30,90,2023-01-02,1,young
+304,CUST304,Female,37,Electronics,2,30,60,2023-07-19,7,middle age
+305,CUST305,Female,18,Beauty,1,30,30,2023-05-16,5,young
+306,CUST306,Male,54,Electronics,1,50,50,2023-08-21,8,old
+307,CUST307,Female,26,Electronics,2,25,50,2023-05-27,5,middle age
+308,CUST308,Female,34,Beauty,4,300,1200,2023-08-05,8,middle age
+309,CUST309,Female,26,Beauty,1,25,25,2023-12-23,12,middle age
+310,CUST310,Female,28,Beauty,1,25,25,2023-10-12,10,middle age
+311,CUST311,Female,32,Beauty,4,25,100,2023-12-05,12,middle age
+312,CUST312,Male,41,Clothing,4,30,120,2023-09-07,9,old
+313,CUST313,Female,55,Beauty,3,500,1500,2023-03-21,3,old
+314,CUST314,Male,52,Clothing,4,30,120,2023-04-08,4,old
+315,CUST315,Male,47,Clothing,2,30,60,2023-06-01,6,old
+316,CUST316,Female,48,Clothing,2,25,50,2023-04-22,4,old
+317,CUST317,Male,22,Electronics,3,30,90,2023-01-30,1,middle age
+318,CUST318,Male,61,Clothing,1,25,25,2023-10-24,10,old
+319,CUST319,Male,31,Clothing,1,500,500,2023-10-05,10,middle age
+320,CUST320,Female,28,Electronics,4,300,1200,2023-02-01,2,middle age
+321,CUST321,Female,26,Electronics,2,25,50,2023-06-10,6,middle age
+322,CUST322,Male,51,Electronics,1,500,500,2023-01-30,1,old
+323,CUST323,Female,29,Beauty,3,300,900,2023-01-26,1,middle age
+324,CUST324,Female,52,Electronics,3,50,150,2023-10-27,10,old
+325,CUST325,Female,52,Electronics,2,25,50,2023-09-02,9,old
+326,CUST326,Female,18,Clothing,3,25,75,2023-09-15,9,young
+327,CUST327,Male,57,Electronics,3,50,150,2023-09-29,9,old
+328,CUST328,Male,39,Beauty,2,50,100,2023-03-22,3,middle age
+329,CUST329,Female,46,Electronics,4,25,100,2023-01-30,1,old
+330,CUST330,Female,25,Beauty,4,50,200,2023-09-18,9,middle age
+331,CUST331,Male,28,Electronics,3,30,90,2023-02-11,2,middle age
+332,CUST332,Male,58,Electronics,4,300,1200,2023-04-06,4,old
+333,CUST333,Female,54,Electronics,4,300,1200,2023-02-05,2,old
+334,CUST334,Male,31,Electronics,3,300,900,2023-11-01,11,middle age
+335,CUST335,Female,47,Beauty,4,30,120,2023-02-04,2,old
+336,CUST336,Female,52,Beauty,3,50,150,2023-12-12,12,old
+337,CUST337,Male,38,Clothing,1,500,500,2023-05-01,5,middle age
+338,CUST338,Male,54,Beauty,2,50,100,2023-07-26,7,old
+339,CUST339,Female,22,Electronics,2,25,50,2023-03-03,3,middle age
+340,CUST340,Female,36,Clothing,4,300,1200,2023-10-19,10,middle age
+341,CUST341,Male,31,Clothing,4,50,200,2023-05-07,5,middle age
+342,CUST342,Female,43,Clothing,4,500,2000,2023-10-24,10,old
+343,CUST343,Male,21,Electronics,2,25,50,2023-11-01,11,middle age
+344,CUST344,Female,42,Beauty,1,30,30,2023-01-21,1,old
+345,CUST345,Male,62,Electronics,1,30,30,2023-11-14,11,old
+346,CUST346,Male,59,Clothing,2,500,1000,2023-02-11,2,old
+347,CUST347,Male,42,Electronics,1,25,25,2023-08-03,8,old
+348,CUST348,Female,35,Electronics,2,300,600,2023-12-03,12,middle age
+349,CUST349,Female,57,Beauty,1,50,50,2023-10-26,10,old
+350,CUST350,Male,25,Beauty,3,25,75,2023-10-17,10,middle age
+351,CUST351,Female,56,Clothing,3,30,90,2023-09-25,9,old
+352,CUST352,Male,57,Electronics,2,500,1000,2023-06-11,6,old
+353,CUST353,Male,31,Electronics,1,500,500,2023-05-14,5,middle age
+354,CUST354,Female,49,Beauty,4,50,200,2023-04-15,4,old
+355,CUST355,Female,55,Electronics,1,500,500,2023-12-09,12,old
+356,CUST356,Male,50,Electronics,3,500,1500,2023-06-10,6,old
+357,CUST357,Female,40,Electronics,3,25,75,2023-05-03,5,middle age
+358,CUST358,Female,32,Beauty,1,300,300,2023-05-16,5,middle age
+359,CUST359,Male,50,Clothing,1,50,50,2023-07-22,7,old
+360,CUST360,Male,42,Clothing,4,25,100,2023-03-09,3,old
+361,CUST361,Female,34,Electronics,4,300,1200,2023-12-10,12,middle age
+362,CUST362,Male,50,Clothing,1,25,25,2023-11-27,11,old
+363,CUST363,Male,64,Beauty,1,25,25,2023-06-03,6,old
+364,CUST364,Female,19,Beauty,1,500,500,2023-08-23,8,young
+365,CUST365,Male,31,Clothing,1,300,300,2023-06-11,6,middle age
+366,CUST366,Male,57,Clothing,2,50,100,2023-02-07,2,old
+367,CUST367,Female,57,Electronics,1,50,50,2023-01-05,1,old
+368,CUST368,Female,56,Clothing,4,300,1200,2023-08-23,8,old
+369,CUST369,Male,23,Electronics,3,500,1500,2023-11-15,11,middle age
+370,CUST370,Male,23,Electronics,2,30,60,2023-10-16,10,middle age
+371,CUST371,Female,20,Beauty,1,25,25,2023-02-21,2,young
+372,CUST372,Female,24,Beauty,3,500,1500,2023-02-07,2,middle age
+373,CUST373,Female,25,Beauty,2,300,600,2023-10-03,10,middle age
+374,CUST374,Female,59,Beauty,3,25,75,2023-04-20,4,old
+375,CUST375,Male,32,Clothing,1,50,50,2023-09-17,9,middle age
+376,CUST376,Female,64,Beauty,1,30,30,2023-05-16,5,old
+377,CUST377,Female,46,Clothing,4,50,200,2023-03-09,3,old
+378,CUST378,Male,50,Beauty,1,300,300,2023-06-28,6,old
+379,CUST379,Female,47,Clothing,1,25,25,2023-02-05,2,old
+380,CUST380,Male,56,Electronics,2,300,600,2023-05-06,5,old
+381,CUST381,Female,44,Clothing,4,25,100,2023-07-09,7,old
+382,CUST382,Female,53,Clothing,2,500,1000,2023-05-26,5,old
+383,CUST383,Female,46,Beauty,3,30,90,2023-03-22,3,old
+384,CUST384,Male,55,Clothing,1,500,500,2023-08-13,8,old
+385,CUST385,Male,50,Electronics,3,500,1500,2023-10-06,10,old
+386,CUST386,Female,54,Electronics,2,300,600,2023-12-27,12,old
+387,CUST387,Male,44,Beauty,1,30,30,2023-06-04,6,old
+388,CUST388,Male,50,Electronics,1,25,25,2023-11-10,11,old
+389,CUST389,Male,21,Clothing,2,25,50,2023-12-01,12,middle age
+390,CUST390,Male,39,Electronics,2,50,100,2023-09-28,9,middle age
+391,CUST391,Male,19,Beauty,2,25,50,2023-01-05,1,young
+392,CUST392,Male,27,Clothing,2,300,600,2023-12-08,12,middle age
+393,CUST393,Female,22,Beauty,2,500,1000,2023-10-11,10,middle age
+394,CUST394,Female,27,Clothing,1,500,500,2023-06-03,6,middle age
+395,CUST395,Male,50,Electronics,2,500,1000,2023-12-06,12,old
+396,CUST396,Female,55,Beauty,1,30,30,2023-02-23,2,old
+397,CUST397,Female,30,Beauty,1,25,25,2023-03-10,3,middle age
+398,CUST398,Female,48,Clothing,2,300,600,2023-05-16,5,old
+399,CUST399,Female,64,Beauty,2,30,60,2023-03-01,3,old
+400,CUST400,Male,53,Clothing,4,50,200,2023-02-24,2,old
+401,CUST401,Female,62,Clothing,1,300,300,2023-10-11,10,old
+402,CUST402,Female,41,Clothing,2,300,600,2023-03-21,3,old
+403,CUST403,Male,32,Clothing,2,300,600,2023-05-20,5,middle age
+404,CUST404,Male,46,Electronics,2,500,1000,2023-05-25,5,old
+405,CUST405,Female,25,Clothing,4,300,1200,2023-11-06,11,middle age
+406,CUST406,Female,22,Beauty,4,25,100,2023-04-18,4,middle age
+407,CUST407,Female,46,Electronics,3,300,900,2023-06-25,6,old
+408,CUST408,Female,64,Beauty,1,500,500,2023-04-15,4,old
+409,CUST409,Female,21,Electronics,3,300,900,2023-12-18,12,middle age
+410,CUST410,Female,29,Clothing,2,50,100,2023-11-21,11,middle age
+411,CUST411,Male,62,Electronics,4,50,200,2023-05-16,5,old
+412,CUST412,Female,19,Electronics,4,500,2000,2023-09-16,9,young
+413,CUST413,Female,44,Beauty,3,25,75,2023-09-08,9,old
+414,CUST414,Male,48,Beauty,4,25,100,2023-05-09,5,old
+415,CUST415,Male,53,Clothing,2,30,60,2023-01-27,1,old
+416,CUST416,Male,53,Electronics,4,500,2000,2023-02-17,2,old
+417,CUST417,Male,43,Electronics,3,300,900,2023-11-21,11,old
+418,CUST418,Female,60,Electronics,2,500,1000,2023-08-05,8,old
+419,CUST419,Female,44,Clothing,3,30,90,2023-05-22,5,old
+420,CUST420,Female,22,Clothing,4,500,2000,2023-01-23,1,middle age
+421,CUST421,Female,37,Clothing,3,500,1500,2023-01-02,1,middle age
+422,CUST422,Female,28,Clothing,3,30,90,2023-06-20,6,middle age
+423,CUST423,Female,27,Clothing,1,25,25,2023-03-08,3,middle age
+424,CUST424,Male,57,Beauty,4,300,1200,2023-11-23,11,old
+425,CUST425,Female,55,Electronics,4,30,120,2023-05-15,5,old
+426,CUST426,Male,23,Electronics,3,50,150,2023-03-24,3,middle age
+427,CUST427,Male,25,Electronics,1,25,25,2023-08-15,8,middle age
+428,CUST428,Female,40,Electronics,4,50,200,2023-10-10,10,middle age
+429,CUST429,Male,64,Electronics,2,25,50,2023-12-28,12,old
+430,CUST430,Female,43,Electronics,3,300,900,2023-08-07,8,old
+431,CUST431,Male,63,Electronics,4,300,1200,2023-10-15,10,old
+432,CUST432,Female,60,Electronics,2,500,1000,2023-01-05,1,old
+433,CUST433,Male,29,Beauty,4,50,200,2023-02-27,2,middle age
+434,CUST434,Female,43,Electronics,2,25,50,2023-02-08,2,old
+435,CUST435,Female,30,Beauty,3,300,900,2023-12-20,12,middle age
+436,CUST436,Female,57,Clothing,4,30,120,2023-03-18,3,old
+437,CUST437,Female,35,Electronics,4,300,1200,2023-10-07,10,middle age
+438,CUST438,Female,42,Clothing,1,30,30,2023-01-19,1,old
+439,CUST439,Male,50,Clothing,3,25,75,2023-07-09,7,old
+440,CUST440,Male,64,Clothing,2,300,600,2023-10-26,10,old
+441,CUST441,Male,57,Beauty,4,300,1200,2023-10-10,10,old
+442,CUST442,Female,60,Clothing,4,25,100,2023-03-17,3,old
+443,CUST443,Male,29,Clothing,2,300,600,2023-08-09,8,middle age
+444,CUST444,Female,61,Clothing,3,30,90,2023-03-07,3,old
+445,CUST445,Female,53,Electronics,1,300,300,2023-01-22,1,old
+446,CUST446,Male,21,Electronics,1,50,50,2023-06-07,6,middle age
+447,CUST447,Male,22,Beauty,4,500,2000,2023-07-06,7,middle age
+448,CUST448,Female,54,Beauty,2,30,60,2023-01-21,1,old
+449,CUST449,Male,25,Electronics,4,50,200,2023-07-03,7,middle age
+450,CUST450,Female,59,Beauty,2,25,50,2023-04-18,4,old
+451,CUST451,Female,45,Electronics,1,30,30,2023-12-16,12,old
+452,CUST452,Female,48,Clothing,3,500,1500,2023-05-08,5,old
+453,CUST453,Female,26,Clothing,2,500,1000,2023-12-08,12,middle age
+454,CUST454,Female,46,Beauty,1,25,25,2023-02-22,2,old
+455,CUST455,Male,31,Electronics,4,25,100,2023-07-01,7,middle age
+456,CUST456,Male,57,Electronics,2,30,60,2023-10-14,10,old
+457,CUST457,Female,58,Beauty,3,300,900,2023-07-28,7,old
+458,CUST458,Female,39,Electronics,4,25,100,2023-11-14,11,middle age
+459,CUST459,Male,28,Clothing,4,300,1200,2023-03-21,3,middle age
+460,CUST460,Male,40,Beauty,1,50,50,2023-05-02,5,middle age
+461,CUST461,Female,18,Beauty,2,500,1000,2023-03-25,3,young
+462,CUST462,Male,63,Electronics,4,300,1200,2023-04-01,4,old
+463,CUST463,Female,54,Beauty,3,500,1500,2023-07-31,7,old
+464,CUST464,Male,38,Electronics,2,300,600,2023-01-13,1,middle age
+465,CUST465,Female,43,Electronics,3,50,150,2023-04-02,4,old
+466,CUST466,Male,63,Electronics,4,25,100,2023-06-20,6,old
+467,CUST467,Female,53,Electronics,3,50,150,2023-07-30,7,old
+468,CUST468,Male,40,Electronics,1,25,25,2023-12-09,12,middle age
+469,CUST469,Male,18,Beauty,3,25,75,2023-05-08,5,young
+470,CUST470,Female,57,Clothing,2,500,1000,2023-05-17,5,old
+471,CUST471,Male,32,Clothing,3,50,150,2023-03-23,3,middle age
+472,CUST472,Female,38,Beauty,3,300,900,2023-12-26,12,middle age
+473,CUST473,Male,64,Beauty,1,50,50,2023-02-25,2,old
+474,CUST474,Female,26,Clothing,3,500,1500,2023-07-15,7,middle age
+475,CUST475,Male,26,Clothing,3,25,75,2023-01-20,1,middle age
+476,CUST476,Female,27,Clothing,4,500,2000,2023-08-29,8,middle age
+477,CUST477,Male,43,Clothing,4,30,120,2023-04-24,4,old
+478,CUST478,Female,58,Clothing,2,30,60,2023-04-13,4,old
+479,CUST479,Male,52,Electronics,4,300,1200,2023-08-24,8,old
+480,CUST480,Female,42,Beauty,4,500,2000,2023-06-29,6,old
+481,CUST481,Female,43,Electronics,4,300,1200,2023-06-06,6,old
+482,CUST482,Female,28,Clothing,4,300,1200,2023-04-27,4,middle age
+483,CUST483,Male,55,Clothing,1,30,30,2023-04-25,4,old
+484,CUST484,Female,19,Clothing,4,300,1200,2023-01-13,1,young
+485,CUST485,Male,24,Electronics,1,30,30,2023-12-04,12,middle age
+486,CUST486,Female,35,Electronics,1,25,25,2023-04-09,4,middle age
+487,CUST487,Male,44,Clothing,4,500,2000,2023-07-24,7,old
+488,CUST488,Female,51,Electronics,3,300,900,2023-06-18,6,old
+489,CUST489,Male,44,Electronics,1,30,30,2023-05-23,5,old
+490,CUST490,Male,34,Clothing,3,50,150,2023-02-05,2,middle age
+491,CUST491,Female,60,Electronics,3,300,900,2023-05-23,5,old
+492,CUST492,Male,61,Beauty,4,25,100,2023-06-29,6,old
+493,CUST493,Male,41,Beauty,2,25,50,2023-11-25,11,old
+494,CUST494,Female,42,Beauty,4,50,200,2023-09-18,9,old
+495,CUST495,Male,24,Beauty,2,30,60,2023-07-24,7,middle age
+496,CUST496,Male,23,Clothing,2,300,600,2023-12-14,12,middle age
+497,CUST497,Male,41,Clothing,4,30,120,2023-10-02,10,old
+498,CUST498,Female,50,Clothing,4,25,100,2023-06-19,6,old
+499,CUST499,Male,46,Beauty,2,30,60,2023-01-15,1,old
+500,CUST500,Female,60,Beauty,4,25,100,2023-03-01,3,old
+501,CUST501,Male,39,Electronics,2,30,60,2023-05-14,5,middle age
+502,CUST502,Male,43,Electronics,3,50,150,2023-04-02,4,old
+503,CUST503,Male,45,Beauty,4,500,2000,2023-10-25,10,old
+504,CUST504,Female,38,Beauty,3,50,150,2023-05-16,5,middle age
+505,CUST505,Male,24,Beauty,1,50,50,2023-01-20,1,middle age
+506,CUST506,Male,34,Beauty,3,500,1500,2023-02-25,2,middle age
+507,CUST507,Female,37,Electronics,3,500,1500,2023-11-02,11,middle age
+508,CUST508,Male,58,Beauty,2,300,600,2023-08-11,8,old
+509,CUST509,Female,37,Electronics,3,300,900,2023-06-26,6,middle age
+510,CUST510,Female,39,Beauty,4,50,200,2023-06-10,6,middle age
+511,CUST511,Male,45,Beauty,2,50,100,2023-08-12,8,old
+512,CUST512,Female,57,Beauty,1,25,25,2023-11-07,11,old
+513,CUST513,Male,24,Electronics,4,25,100,2023-09-19,9,middle age
+514,CUST514,Female,18,Electronics,1,300,300,2023-03-01,3,young
+515,CUST515,Female,49,Clothing,3,300,900,2023-07-17,7,old
+516,CUST516,Male,30,Beauty,4,25,100,2023-10-23,10,middle age
+517,CUST517,Female,47,Clothing,4,25,100,2023-04-08,4,old
+518,CUST518,Female,40,Clothing,1,30,30,2023-05-11,5,middle age
+519,CUST519,Female,36,Electronics,4,30,120,2023-01-23,1,middle age
+520,CUST520,Female,49,Electronics,4,25,100,2023-12-29,12,old
+521,CUST521,Female,47,Clothing,4,30,120,2023-08-12,8,old
+522,CUST522,Male,46,Beauty,3,500,1500,2023-01-01,1,old
+523,CUST523,Female,62,Electronics,1,300,300,2023-09-24,9,old
+524,CUST524,Male,46,Beauty,4,300,1200,2023-10-03,10,old
+525,CUST525,Female,47,Beauty,2,25,50,2023-12-18,12,old
+526,CUST526,Male,33,Clothing,2,50,100,2023-12-10,12,middle age
+527,CUST527,Male,57,Clothing,2,25,50,2023-04-11,4,old
+528,CUST528,Female,36,Clothing,2,30,60,2023-07-06,7,middle age
+529,CUST529,Female,35,Clothing,3,50,150,2023-08-09,8,middle age
+530,CUST530,Female,18,Electronics,4,30,120,2023-02-05,2,young
+531,CUST531,Male,31,Electronics,1,500,500,2023-12-07,12,middle age
+532,CUST532,Female,64,Clothing,4,30,120,2023-06-19,6,old
+533,CUST533,Male,19,Electronics,3,500,1500,2023-11-16,11,young
+534,CUST534,Male,45,Clothing,2,500,1000,2023-06-10,6,old
+535,CUST535,Male,47,Beauty,3,30,90,2023-12-06,12,old
+536,CUST536,Female,55,Beauty,4,30,120,2023-03-05,3,old
+537,CUST537,Female,21,Beauty,1,500,500,2023-06-03,6,middle age
+538,CUST538,Male,18,Clothing,3,50,150,2023-09-17,9,young
+539,CUST539,Male,25,Beauty,1,500,500,2023-06-08,6,middle age
+540,CUST540,Female,46,Electronics,3,300,900,2023-12-08,12,old
+541,CUST541,Male,56,Beauty,1,500,500,2023-07-29,7,old
+542,CUST542,Female,20,Beauty,1,50,50,2023-06-17,6,young
+543,CUST543,Male,49,Beauty,2,300,600,2023-07-26,7,old
+544,CUST544,Female,27,Electronics,1,25,25,2023-12-23,12,middle age
+545,CUST545,Male,27,Clothing,2,25,50,2023-06-01,6,middle age
+546,CUST546,Female,36,Electronics,4,50,200,2023-10-11,10,middle age
+547,CUST547,Male,63,Clothing,4,500,2000,2023-03-07,3,old
+548,CUST548,Female,51,Clothing,2,30,60,2023-04-09,4,old
+549,CUST549,Female,50,Beauty,2,50,100,2023-08-04,8,old
+550,CUST550,Male,40,Clothing,3,300,900,2023-12-07,12,middle age
+551,CUST551,Male,45,Electronics,3,300,900,2023-07-14,7,old
+552,CUST552,Female,49,Electronics,3,25,75,2023-12-13,12,old
+553,CUST553,Male,24,Clothing,4,300,1200,2023-03-31,3,middle age
+554,CUST554,Female,46,Beauty,3,50,150,2023-11-12,11,old
+555,CUST555,Male,25,Beauty,1,300,300,2023-10-19,10,middle age
+556,CUST556,Female,18,Electronics,1,50,50,2023-06-04,6,young
+557,CUST557,Female,20,Beauty,3,30,90,2023-07-27,7,young
+558,CUST558,Female,41,Clothing,1,25,25,2023-10-08,10,old
+559,CUST559,Female,40,Clothing,4,300,1200,2023-01-01,1,middle age
+560,CUST560,Female,25,Electronics,1,50,50,2023-06-05,6,middle age
+561,CUST561,Female,64,Clothing,4,500,2000,2023-05-27,5,old
+562,CUST562,Male,54,Electronics,2,25,50,2023-04-18,4,old
+563,CUST563,Male,20,Clothing,2,30,60,2023-08-09,8,young
+564,CUST564,Male,50,Electronics,2,50,100,2023-10-24,10,old
+565,CUST565,Female,45,Beauty,2,30,60,2023-11-07,11,old
+566,CUST566,Female,64,Clothing,1,30,30,2023-12-02,12,old
+567,CUST567,Female,25,Clothing,3,300,900,2023-06-14,6,middle age
+568,CUST568,Female,51,Electronics,1,300,300,2023-08-27,8,old
+569,CUST569,Male,52,Electronics,4,50,200,2023-08-15,8,old
+570,CUST570,Male,49,Clothing,1,500,500,2023-08-15,8,old
+571,CUST571,Female,41,Electronics,1,50,50,2023-12-12,12,old
+572,CUST572,Male,31,Clothing,4,500,2000,2023-04-20,4,middle age
+573,CUST573,Male,49,Beauty,2,30,60,2023-09-19,9,old
+574,CUST574,Female,63,Electronics,2,25,50,2023-08-31,8,old
+575,CUST575,Male,60,Clothing,2,50,100,2023-03-28,3,old
+576,CUST576,Female,33,Beauty,3,50,150,2023-12-04,12,middle age
+577,CUST577,Male,21,Beauty,4,500,2000,2023-02-13,2,middle age
+578,CUST578,Female,54,Clothing,4,30,120,2023-05-26,5,old
+579,CUST579,Female,38,Electronics,1,30,30,2023-09-21,9,middle age
+580,CUST580,Female,31,Clothing,3,500,1500,2023-12-06,12,middle age
+581,CUST581,Female,48,Beauty,2,30,60,2023-11-21,11,old
+582,CUST582,Male,35,Clothing,3,300,900,2023-11-14,11,middle age
+583,CUST583,Female,24,Electronics,4,25,100,2023-06-21,6,middle age
+584,CUST584,Female,27,Beauty,4,50,200,2023-02-17,2,middle age
+585,CUST585,Female,24,Clothing,1,25,25,2023-05-01,5,middle age
+586,CUST586,Male,50,Electronics,1,50,50,2023-12-11,12,old
+587,CUST587,Female,40,Beauty,4,300,1200,2023-06-08,6,middle age
+588,CUST588,Male,38,Electronics,2,30,60,2023-04-26,4,middle age
+589,CUST589,Female,36,Beauty,2,500,1000,2023-04-12,4,middle age
+590,CUST590,Male,36,Clothing,3,300,900,2023-03-17,3,middle age
+591,CUST591,Male,53,Electronics,4,25,100,2023-01-13,1,old
+592,CUST592,Female,46,Beauty,4,500,2000,2023-01-24,1,old
+593,CUST593,Male,35,Electronics,2,30,60,2023-05-06,5,middle age
+594,CUST594,Female,19,Electronics,2,300,600,2023-09-01,9,young
+595,CUST595,Female,18,Clothing,4,500,2000,2023-11-09,11,young
+596,CUST596,Female,64,Electronics,1,300,300,2023-02-07,2,old
+597,CUST597,Male,22,Beauty,4,300,1200,2023-08-22,8,middle age
+598,CUST598,Male,37,Beauty,4,30,120,2023-08-01,8,middle age
+599,CUST599,Female,28,Beauty,2,50,100,2023-11-19,11,middle age
+600,CUST600,Female,59,Beauty,2,500,1000,2023-10-22,10,old
+601,CUST601,Male,19,Clothing,1,30,30,2023-04-10,4,young
+602,CUST602,Female,20,Electronics,1,300,300,2023-12-23,12,young
+603,CUST603,Female,40,Clothing,3,30,90,2023-07-16,7,middle age
+604,CUST604,Female,29,Electronics,4,50,200,2023-09-11,9,middle age
+605,CUST605,Male,37,Electronics,2,500,1000,2023-07-24,7,middle age
+606,CUST606,Male,22,Electronics,1,50,50,2023-05-05,5,middle age
+607,CUST607,Male,54,Clothing,3,25,75,2023-03-17,3,old
+608,CUST608,Female,55,Electronics,3,500,1500,2023-12-02,12,old
+609,CUST609,Female,47,Clothing,2,50,100,2023-12-19,12,old
+610,CUST610,Female,26,Beauty,2,300,600,2023-01-03,1,middle age
+611,CUST611,Male,51,Beauty,3,500,1500,2023-02-24,2,old
+612,CUST612,Female,61,Electronics,1,500,500,2023-08-06,8,old
+613,CUST613,Female,52,Clothing,3,30,90,2023-04-23,4,old
+614,CUST614,Female,39,Beauty,4,300,1200,2023-04-01,4,middle age
+615,CUST615,Female,61,Clothing,4,25,100,2023-12-23,12,old
+616,CUST616,Male,41,Clothing,2,50,100,2023-09-23,9,old
+617,CUST617,Male,34,Electronics,1,30,30,2023-08-26,8,middle age
+618,CUST618,Female,27,Beauty,1,50,50,2023-01-26,1,middle age
+619,CUST619,Male,47,Electronics,4,25,100,2023-10-13,10,old
+620,CUST620,Male,63,Electronics,3,25,75,2023-05-08,5,old
+621,CUST621,Female,40,Beauty,2,500,1000,2023-03-04,3,middle age
+622,CUST622,Female,49,Beauty,3,25,75,2023-08-22,8,old
+623,CUST623,Male,34,Clothing,3,50,150,2023-03-10,3,middle age
+624,CUST624,Female,34,Beauty,3,300,900,2023-08-26,8,middle age
+625,CUST625,Male,31,Clothing,1,300,300,2023-12-08,12,middle age
+626,CUST626,Female,26,Clothing,4,500,2000,2023-09-29,9,middle age
+627,CUST627,Male,57,Clothing,1,50,50,2023-10-14,10,old
+628,CUST628,Female,19,Beauty,4,50,200,2023-11-01,11,young
+629,CUST629,Male,62,Electronics,2,25,50,2023-06-12,6,old
+630,CUST630,Male,42,Clothing,2,50,100,2023-08-15,8,old
+631,CUST631,Male,56,Electronics,3,30,90,2023-11-10,11,old
+632,CUST632,Female,26,Electronics,4,25,100,2023-09-16,9,middle age
+633,CUST633,Male,39,Beauty,4,30,120,2023-08-07,8,middle age
+634,CUST634,Male,60,Electronics,4,500,2000,2023-10-08,10,old
+635,CUST635,Female,63,Electronics,3,300,900,2023-08-17,8,old
+636,CUST636,Female,21,Beauty,3,500,1500,2023-03-23,3,middle age
+637,CUST637,Male,43,Clothing,2,300,600,2023-09-01,9,old
+638,CUST638,Male,46,Electronics,1,500,500,2023-08-19,8,old
+639,CUST639,Female,62,Beauty,4,50,200,2023-05-13,5,old
+640,CUST640,Female,51,Electronics,4,30,120,2023-05-07,5,old
+641,CUST641,Female,40,Electronics,1,300,300,2023-11-23,11,middle age
+642,CUST642,Female,54,Clothing,4,25,100,2023-05-22,5,old
+643,CUST643,Female,28,Electronics,3,30,90,2023-09-24,9,middle age
+644,CUST644,Male,23,Beauty,3,25,75,2023-09-06,9,middle age
+645,CUST645,Female,35,Electronics,4,30,120,2023-11-17,11,middle age
+646,CUST646,Male,38,Clothing,3,30,90,2023-05-03,5,middle age
+647,CUST647,Male,59,Clothing,3,500,1500,2023-05-21,5,old
+648,CUST648,Male,53,Beauty,4,300,1200,2023-08-14,8,old
+649,CUST649,Female,58,Clothing,2,300,600,2023-02-09,2,old
+650,CUST650,Male,55,Electronics,1,30,30,2024-01-01,1,old
+651,CUST651,Male,51,Clothing,3,50,150,2023-05-27,5,old
+652,CUST652,Female,34,Beauty,2,50,100,2023-05-01,5,middle age
+653,CUST653,Male,54,Clothing,3,25,75,2023-05-20,5,old
+654,CUST654,Male,42,Clothing,3,25,75,2023-06-21,6,old
+655,CUST655,Female,55,Clothing,1,500,500,2023-06-13,6,old
+656,CUST656,Male,29,Beauty,3,30,90,2023-10-04,10,middle age
+657,CUST657,Male,40,Clothing,1,25,25,2023-02-11,2,middle age
+658,CUST658,Male,59,Clothing,1,25,25,2023-03-12,3,old
+659,CUST659,Female,39,Electronics,1,30,30,2023-03-19,3,middle age
+660,CUST660,Female,38,Beauty,2,500,1000,2023-04-29,4,middle age
+661,CUST661,Female,44,Clothing,4,25,100,2023-07-16,7,old
+662,CUST662,Male,48,Beauty,2,500,1000,2023-12-22,12,old
+663,CUST663,Male,23,Clothing,4,300,1200,2023-03-20,3,middle age
+664,CUST664,Female,44,Clothing,4,500,2000,2023-12-28,12,old
+665,CUST665,Male,57,Clothing,1,50,50,2023-04-20,4,old
+666,CUST666,Male,51,Electronics,3,50,150,2023-02-02,2,old
+667,CUST667,Female,29,Electronics,1,500,500,2023-08-01,8,middle age
+668,CUST668,Female,62,Electronics,3,50,150,2023-07-28,7,old
+669,CUST669,Male,24,Beauty,4,300,1200,2023-06-19,6,middle age
+670,CUST670,Male,27,Beauty,1,30,30,2023-10-05,10,middle age
+671,CUST671,Male,62,Electronics,3,50,150,2023-08-27,8,old
+672,CUST672,Female,34,Beauty,2,50,100,2023-08-01,8,middle age
+673,CUST673,Female,43,Clothing,3,500,1500,2023-02-01,2,old
+674,CUST674,Female,38,Clothing,1,300,300,2023-04-16,4,middle age
+675,CUST675,Female,45,Clothing,2,30,60,2023-08-04,8,old
+676,CUST676,Male,63,Electronics,3,500,1500,2023-07-19,7,old
+677,CUST677,Female,19,Beauty,3,500,1500,2023-10-27,10,young
+678,CUST678,Female,60,Electronics,3,300,900,2023-12-23,12,old
+679,CUST679,Female,18,Beauty,3,30,90,2023-01-11,1,young
+680,CUST680,Female,53,Clothing,3,300,900,2023-10-22,10,old
+681,CUST681,Female,43,Electronics,2,30,60,2023-07-14,7,old
+682,CUST682,Male,46,Beauty,4,300,1200,2023-09-02,9,old
+683,CUST683,Male,38,Beauty,2,500,1000,2023-01-04,1,middle age
+684,CUST684,Female,28,Clothing,2,500,1000,2023-06-30,6,middle age
+685,CUST685,Male,57,Electronics,2,25,50,2023-06-02,6,old
+686,CUST686,Female,28,Electronics,4,50,200,2023-07-19,7,middle age
+687,CUST687,Female,53,Electronics,1,300,300,2023-08-03,8,old
+688,CUST688,Male,56,Clothing,4,25,100,2023-10-03,10,old
+689,CUST689,Male,57,Electronics,2,50,100,2023-10-07,10,old
+690,CUST690,Female,52,Clothing,3,300,900,2023-11-05,11,old
+691,CUST691,Female,51,Clothing,3,30,90,2023-04-23,4,old
+692,CUST692,Female,64,Clothing,2,50,100,2023-09-07,9,old
+693,CUST693,Male,41,Beauty,3,500,1500,2023-04-23,4,old
+694,CUST694,Female,39,Electronics,2,25,50,2023-05-20,5,middle age
+695,CUST695,Female,22,Electronics,3,50,150,2023-08-12,8,middle age
+696,CUST696,Female,50,Clothing,4,50,200,2023-09-06,9,old
+697,CUST697,Male,53,Clothing,1,500,500,2023-01-15,1,old
+698,CUST698,Female,64,Electronics,1,300,300,2023-07-19,7,old
+699,CUST699,Female,37,Clothing,4,30,120,2023-06-22,6,middle age
+700,CUST700,Male,36,Electronics,4,500,2000,2023-12-09,12,middle age
+701,CUST701,Female,52,Beauty,2,30,60,2023-12-14,12,old
+702,CUST702,Female,60,Clothing,2,300,600,2023-07-27,7,old
+703,CUST703,Male,34,Electronics,2,50,100,2023-03-26,3,middle age
+704,CUST704,Female,62,Clothing,3,30,90,2023-08-28,8,old
+705,CUST705,Male,60,Electronics,2,25,50,2023-03-07,3,old
+706,CUST706,Male,51,Electronics,4,25,100,2023-11-15,11,old
+707,CUST707,Female,26,Clothing,1,500,500,2023-10-01,10,middle age
+708,CUST708,Female,43,Beauty,3,300,900,2023-01-14,1,old
+709,CUST709,Female,19,Electronics,2,500,1000,2023-07-21,7,young
+710,CUST710,Female,26,Electronics,3,500,1500,2023-10-31,10,middle age
+711,CUST711,Male,26,Electronics,3,500,1500,2023-10-16,10,middle age
+712,CUST712,Female,57,Beauty,2,25,50,2023-12-06,12,old
+713,CUST713,Male,34,Beauty,3,25,75,2023-01-14,1,middle age
+714,CUST714,Female,18,Clothing,1,500,500,2023-02-12,2,young
+715,CUST715,Female,42,Beauty,4,25,100,2023-11-26,11,old
+716,CUST716,Female,60,Clothing,4,300,1200,2023-08-08,8,old
+717,CUST717,Male,57,Clothing,1,500,500,2023-03-11,3,old
+718,CUST718,Female,59,Beauty,3,25,75,2023-08-25,8,old
+719,CUST719,Female,42,Clothing,2,30,60,2023-04-04,4,old
+720,CUST720,Female,56,Beauty,3,500,1500,2023-01-26,1,old
+721,CUST721,Female,52,Clothing,1,500,500,2023-05-14,5,old
+722,CUST722,Male,20,Beauty,3,300,900,2023-07-14,7,young
+723,CUST723,Female,54,Beauty,4,50,200,2023-06-17,6,old
+724,CUST724,Male,61,Clothing,3,50,150,2023-04-19,4,old
+725,CUST725,Male,61,Electronics,1,300,300,2023-08-21,8,old
+726,CUST726,Male,47,Clothing,4,300,1200,2023-06-17,6,old
+727,CUST727,Male,55,Beauty,3,300,900,2023-06-22,6,old
+728,CUST728,Male,51,Electronics,3,50,150,2023-07-14,7,old
+729,CUST729,Male,29,Clothing,4,300,1200,2023-05-23,5,middle age
+730,CUST730,Female,36,Clothing,2,25,50,2023-08-04,8,middle age
+731,CUST731,Male,54,Clothing,4,500,2000,2023-05-10,5,old
+732,CUST732,Male,61,Electronics,2,500,1000,2023-02-11,2,old
+733,CUST733,Male,34,Beauty,1,30,30,2023-08-29,8,middle age
+734,CUST734,Female,27,Clothing,1,30,30,2023-01-10,1,middle age
+735,CUST735,Female,64,Clothing,4,500,2000,2023-10-04,10,old
+736,CUST736,Male,29,Clothing,4,25,100,2023-01-27,1,middle age
+737,CUST737,Female,33,Clothing,1,50,50,2023-06-29,6,middle age
+738,CUST738,Male,41,Clothing,2,50,100,2023-04-25,4,old
+739,CUST739,Male,36,Beauty,1,25,25,2023-11-29,11,middle age
+740,CUST740,Female,25,Beauty,4,50,200,2023-02-05,2,middle age
+741,CUST741,Male,48,Clothing,1,300,300,2023-11-30,11,old
+742,CUST742,Female,38,Electronics,4,500,2000,2023-01-21,1,middle age
+743,CUST743,Female,34,Beauty,4,500,2000,2023-01-16,1,middle age
+744,CUST744,Male,40,Electronics,1,25,25,2023-05-07,5,middle age
+745,CUST745,Male,54,Beauty,2,50,100,2023-04-13,4,old
+746,CUST746,Female,33,Clothing,3,30,90,2023-01-11,1,middle age
+747,CUST747,Male,23,Beauty,1,30,30,2023-11-15,11,middle age
+748,CUST748,Male,25,Clothing,3,50,150,2023-03-20,3,middle age
+749,CUST749,Male,42,Beauty,1,30,30,2023-05-03,5,old
+750,CUST750,Female,35,Clothing,3,25,75,2023-03-06,3,middle age
+751,CUST751,Female,42,Clothing,2,25,50,2023-08-31,8,old
+752,CUST752,Male,29,Clothing,2,50,100,2023-12-09,12,middle age
+753,CUST753,Female,32,Clothing,1,30,30,2023-02-28,2,middle age
+754,CUST754,Female,43,Electronics,4,25,100,2023-10-16,10,old
+755,CUST755,Female,58,Clothing,3,25,75,2023-04-22,4,old
+756,CUST756,Female,62,Electronics,4,300,1200,2023-08-27,8,old
+757,CUST757,Female,43,Electronics,4,300,1200,2023-12-25,12,old
+758,CUST758,Male,64,Clothing,4,25,100,2023-05-12,5,old
+759,CUST759,Male,49,Electronics,2,50,100,2023-07-08,7,old
+760,CUST760,Male,27,Beauty,1,500,500,2023-03-27,3,middle age
+761,CUST761,Female,33,Clothing,1,500,500,2023-11-07,11,middle age
+762,CUST762,Female,24,Electronics,2,25,50,2023-11-07,11,middle age
+763,CUST763,Male,34,Clothing,2,25,50,2023-02-28,2,middle age
+764,CUST764,Female,40,Clothing,1,25,25,2023-03-25,3,middle age
+765,CUST765,Male,43,Clothing,4,50,200,2023-06-09,6,old
+766,CUST766,Male,38,Electronics,3,300,900,2023-02-25,2,middle age
+767,CUST767,Male,39,Beauty,3,25,75,2023-10-24,10,middle age
+768,CUST768,Female,24,Beauty,3,25,75,2023-01-14,1,middle age
+769,CUST769,Female,31,Electronics,4,30,120,2023-06-09,6,middle age
+770,CUST770,Male,32,Clothing,1,50,50,2023-10-22,10,middle age
+771,CUST771,Male,24,Electronics,2,25,50,2023-12-13,12,middle age
+772,CUST772,Male,26,Electronics,1,30,30,2023-07-12,7,middle age
+773,CUST773,Male,25,Electronics,4,500,2000,2023-07-23,7,middle age
+774,CUST774,Female,40,Clothing,2,25,50,2023-04-12,4,middle age
+775,CUST775,Female,46,Electronics,4,25,100,2023-02-08,2,old
+776,CUST776,Male,35,Clothing,3,30,90,2023-10-31,10,middle age
+777,CUST777,Male,48,Electronics,3,50,150,2023-12-20,12,old
+778,CUST778,Female,47,Beauty,4,25,100,2023-11-18,11,old
+779,CUST779,Female,56,Electronics,2,500,1000,2023-05-05,5,old
+780,CUST780,Male,52,Electronics,2,25,50,2023-02-22,2,old
+781,CUST781,Male,35,Beauty,1,500,500,2023-12-23,12,middle age
+782,CUST782,Male,59,Clothing,3,300,900,2023-06-04,6,old
+783,CUST783,Female,56,Clothing,1,300,300,2023-12-17,12,old
+784,CUST784,Female,34,Electronics,1,500,500,2023-11-04,11,middle age
+785,CUST785,Female,31,Beauty,4,50,200,2023-03-03,3,middle age
+786,CUST786,Male,48,Clothing,4,25,100,2023-10-17,10,old
+787,CUST787,Male,41,Electronics,1,25,25,2023-01-22,1,old
+788,CUST788,Female,52,Beauty,3,300,900,2023-06-27,6,old
+789,CUST789,Female,61,Clothing,4,500,2000,2023-09-30,9,old
+790,CUST790,Male,62,Clothing,1,25,25,2023-08-08,8,old
+791,CUST791,Female,51,Beauty,1,25,25,2023-12-05,12,old
+792,CUST792,Female,20,Beauty,1,50,50,2023-07-09,7,young
+793,CUST793,Male,54,Beauty,1,30,30,2023-02-05,2,old
+794,CUST794,Female,60,Beauty,1,300,300,2023-09-17,9,old
+795,CUST795,Male,57,Electronics,1,300,300,2023-11-28,11,old
+796,CUST796,Male,43,Beauty,4,30,120,2023-06-24,6,old
+797,CUST797,Male,40,Clothing,3,25,75,2023-01-07,1,middle age
+798,CUST798,Male,61,Clothing,1,50,50,2023-08-04,8,old
+799,CUST799,Male,56,Electronics,2,50,100,2023-09-08,9,old
+800,CUST800,Male,32,Clothing,4,300,1200,2023-02-24,2,middle age
+801,CUST801,Male,21,Clothing,4,50,200,2023-08-10,8,middle age
+802,CUST802,Female,46,Beauty,1,30,30,2023-07-05,7,old
+803,CUST803,Male,39,Clothing,4,25,100,2023-11-22,11,middle age
+804,CUST804,Male,42,Electronics,1,30,30,2023-08-24,8,old
+805,CUST805,Female,30,Beauty,3,500,1500,2023-12-29,12,middle age
+806,CUST806,Female,35,Beauty,3,300,900,2023-03-20,3,middle age
+807,CUST807,Female,50,Electronics,4,50,200,2023-08-11,8,old
+808,CUST808,Male,33,Beauty,4,500,2000,2023-04-01,4,middle age
+809,CUST809,Female,62,Beauty,2,50,100,2023-09-25,9,old
+810,CUST810,Male,59,Electronics,4,25,100,2023-11-30,11,old
+811,CUST811,Male,61,Beauty,2,25,50,2023-05-19,5,old
+812,CUST812,Male,19,Electronics,3,25,75,2023-11-12,11,young
+813,CUST813,Male,52,Electronics,3,50,150,2023-10-03,10,old
+814,CUST814,Female,59,Clothing,1,500,500,2023-09-05,9,old
+815,CUST815,Female,51,Clothing,3,25,75,2023-08-27,8,old
+816,CUST816,Male,47,Beauty,2,500,1000,2023-08-12,8,old
+817,CUST817,Male,30,Beauty,4,50,200,2023-10-31,10,middle age
+818,CUST818,Male,30,Electronics,1,500,500,2023-05-18,5,middle age
+819,CUST819,Female,35,Beauty,2,50,100,2023-06-15,6,middle age
+820,CUST820,Male,49,Electronics,4,50,200,2023-05-06,5,old
+821,CUST821,Male,49,Electronics,1,300,300,2023-02-14,2,old
+822,CUST822,Female,52,Beauty,3,50,150,2023-05-23,5,old
+823,CUST823,Female,56,Electronics,2,50,100,2023-08-19,8,old
+824,CUST824,Male,63,Clothing,4,30,120,2023-05-05,5,old
+825,CUST825,Female,46,Beauty,1,25,25,2023-08-26,8,old
+826,CUST826,Female,46,Clothing,1,300,300,2023-10-19,10,old
+827,CUST827,Male,61,Beauty,3,300,900,2023-11-09,11,old
+828,CUST828,Female,33,Electronics,4,300,1200,2023-12-09,12,middle age
+829,CUST829,Male,61,Beauty,3,30,90,2023-07-14,7,old
+830,CUST830,Female,64,Clothing,3,50,150,2023-06-22,6,old
+831,CUST831,Male,27,Electronics,4,25,100,2023-01-15,1,middle age
+832,CUST832,Male,47,Beauty,4,500,2000,2023-09-11,9,old
+833,CUST833,Male,42,Beauty,4,50,200,2023-06-16,6,old
+834,CUST834,Female,56,Beauty,2,30,60,2023-04-04,4,old
+835,CUST835,Male,37,Clothing,4,50,200,2023-09-07,9,middle age
+836,CUST836,Female,22,Clothing,1,50,50,2023-04-19,4,middle age
+837,CUST837,Male,18,Beauty,3,30,90,2023-07-01,7,young
+838,CUST838,Male,47,Electronics,2,300,600,2023-05-13,5,old
+839,CUST839,Female,20,Electronics,4,300,1200,2023-06-24,6,young
+840,CUST840,Male,62,Clothing,2,25,50,2023-05-24,5,old
+841,CUST841,Male,31,Electronics,4,25,100,2023-11-02,11,middle age
+842,CUST842,Female,47,Clothing,2,300,600,2023-12-26,12,old
+843,CUST843,Male,21,Beauty,3,500,1500,2023-05-22,5,middle age
+844,CUST844,Male,35,Clothing,3,50,150,2023-10-12,10,middle age
+845,CUST845,Male,54,Clothing,1,500,500,2023-01-06,1,old
+846,CUST846,Male,42,Beauty,1,50,50,2023-09-22,9,old
+847,CUST847,Female,18,Electronics,4,300,1200,2023-04-08,4,young
+848,CUST848,Female,63,Clothing,3,25,75,2023-02-13,2,old
+849,CUST849,Male,32,Clothing,2,25,50,2023-05-04,5,middle age
+850,CUST850,Female,26,Beauty,2,500,1000,2023-07-28,7,middle age
+851,CUST851,Male,32,Electronics,2,25,50,2023-09-08,9,middle age
+852,CUST852,Female,41,Clothing,1,300,300,2023-10-12,10,old
+853,CUST853,Male,21,Beauty,2,500,1000,2023-05-04,5,middle age
+854,CUST854,Male,29,Clothing,1,50,50,2023-12-20,12,middle age
+855,CUST855,Male,54,Beauty,1,25,25,2023-09-01,9,old
+856,CUST856,Male,54,Electronics,4,30,120,2023-11-27,11,old
+857,CUST857,Male,60,Electronics,2,25,50,2023-12-31,12,old
+858,CUST858,Male,23,Electronics,2,50,100,2023-09-09,9,middle age
+859,CUST859,Female,56,Electronics,3,500,1500,2023-08-18,8,old
+860,CUST860,Male,63,Clothing,4,50,200,2023-01-09,1,old
+861,CUST861,Female,41,Clothing,3,30,90,2023-02-17,2,old
+862,CUST862,Male,28,Electronics,4,300,1200,2023-05-31,5,middle age
+863,CUST863,Female,30,Electronics,2,25,50,2023-04-24,4,middle age
+864,CUST864,Female,51,Electronics,1,500,500,2023-07-27,7,old
+865,CUST865,Female,42,Clothing,1,300,300,2023-12-21,12,old
+866,CUST866,Male,24,Electronics,1,50,50,2023-05-05,5,middle age
+867,CUST867,Male,21,Electronics,1,500,500,2023-06-06,6,middle age
+868,CUST868,Female,25,Electronics,1,300,300,2023-12-06,12,middle age
+869,CUST869,Male,37,Beauty,3,500,1500,2023-10-25,10,middle age
+870,CUST870,Female,46,Electronics,4,30,120,2023-07-08,7,old
+871,CUST871,Male,62,Beauty,2,30,60,2023-08-31,8,old
+872,CUST872,Female,63,Beauty,3,25,75,2023-10-11,10,old
+873,CUST873,Female,27,Electronics,4,25,100,2023-09-29,9,middle age
+874,CUST874,Male,60,Beauty,1,30,30,2023-06-26,6,old
+875,CUST875,Female,51,Electronics,4,500,2000,2023-08-06,8,old
+876,CUST876,Male,43,Clothing,4,30,120,2023-10-09,10,old
+877,CUST877,Female,58,Clothing,1,25,25,2023-06-19,6,old
+878,CUST878,Female,20,Clothing,1,30,30,2023-06-30,6,young
+879,CUST879,Male,23,Clothing,1,30,30,2023-12-26,12,middle age
+880,CUST880,Male,22,Beauty,2,500,1000,2023-08-21,8,middle age
+881,CUST881,Male,22,Electronics,1,300,300,2023-05-19,5,middle age
+882,CUST882,Female,64,Electronics,2,25,50,2023-06-06,6,old
+883,CUST883,Male,40,Electronics,1,500,500,2023-05-09,5,middle age
+884,CUST884,Female,26,Clothing,2,30,60,2023-04-29,4,middle age
+885,CUST885,Female,52,Clothing,4,30,120,2023-03-03,3,old
+886,CUST886,Male,37,Electronics,3,300,900,2023-04-09,4,middle age
+887,CUST887,Male,59,Clothing,4,25,100,2023-06-11,6,old
+888,CUST888,Female,52,Electronics,4,25,100,2023-03-03,3,old
+889,CUST889,Female,35,Electronics,1,50,50,2023-10-02,10,middle age
+890,CUST890,Male,34,Electronics,2,25,50,2023-12-20,12,middle age
+891,CUST891,Male,41,Electronics,3,300,900,2023-04-05,4,old
+892,CUST892,Male,20,Electronics,1,50,50,2023-04-09,4,young
+893,CUST893,Male,49,Electronics,1,50,50,2023-04-21,4,old
+894,CUST894,Male,52,Electronics,1,30,30,2023-09-05,9,old
+895,CUST895,Female,55,Clothing,4,30,120,2023-05-22,5,old
+896,CUST896,Female,30,Electronics,2,25,50,2023-10-29,10,middle age
+897,CUST897,Female,64,Electronics,2,50,100,2023-09-26,9,old
+898,CUST898,Female,42,Clothing,3,30,90,2023-11-02,11,old
+899,CUST899,Male,26,Clothing,2,300,600,2023-05-25,5,middle age
+900,CUST900,Male,21,Clothing,2,30,60,2023-02-21,2,middle age
+901,CUST901,Male,31,Electronics,1,30,30,2023-04-10,4,middle age
+902,CUST902,Female,54,Beauty,1,50,50,2023-06-01,6,old
+903,CUST903,Female,51,Beauty,4,50,200,2023-04-27,4,old
+904,CUST904,Male,28,Clothing,1,500,500,2023-07-04,7,middle age
+905,CUST905,Male,58,Beauty,1,300,300,2023-04-02,4,old
+906,CUST906,Female,20,Clothing,1,50,50,2023-06-04,6,young
+907,CUST907,Female,45,Electronics,1,25,25,2023-01-08,1,old
+908,CUST908,Male,46,Beauty,4,300,1200,2023-12-29,12,old
+909,CUST909,Male,26,Electronics,1,300,300,2023-10-01,10,middle age
+910,CUST910,Female,20,Beauty,3,50,150,2023-03-06,3,young
+911,CUST911,Male,42,Electronics,3,300,900,2023-05-21,5,old
+912,CUST912,Male,51,Beauty,3,50,150,2023-01-24,1,old
+913,CUST913,Male,29,Electronics,3,30,90,2023-01-28,1,middle age
+914,CUST914,Female,59,Electronics,1,500,500,2023-10-11,10,old
+915,CUST915,Female,26,Beauty,3,30,90,2023-05-30,5,middle age
+916,CUST916,Female,32,Electronics,1,50,50,2023-12-24,12,middle age
+917,CUST917,Female,57,Electronics,4,50,200,2023-03-06,3,old
+918,CUST918,Female,42,Electronics,3,30,90,2023-11-23,11,old
+919,CUST919,Female,22,Beauty,2,25,50,2023-09-09,9,middle age
+920,CUST920,Female,28,Beauty,3,25,75,2023-02-22,2,middle age
+921,CUST921,Male,51,Electronics,3,25,75,2023-01-07,1,old
+922,CUST922,Male,41,Electronics,1,50,50,2023-10-21,10,old
+923,CUST923,Male,32,Beauty,3,300,900,2023-05-26,5,middle age
+924,CUST924,Male,55,Beauty,2,50,100,2023-08-29,8,old
+925,CUST925,Male,25,Electronics,1,300,300,2023-09-03,9,middle age
+926,CUST926,Male,22,Electronics,1,30,30,2023-08-14,8,middle age
+927,CUST927,Male,43,Electronics,4,500,2000,2023-06-24,6,old
+928,CUST928,Female,35,Clothing,4,300,1200,2023-04-05,4,middle age
+929,CUST929,Female,23,Beauty,3,25,75,2023-01-27,1,middle age
+930,CUST930,Male,54,Clothing,4,50,200,2023-05-10,5,old
+931,CUST931,Male,30,Beauty,4,30,120,2023-09-02,9,middle age
+932,CUST932,Female,45,Beauty,4,25,100,2023-02-28,2,old
+933,CUST933,Male,22,Beauty,1,30,30,2023-02-03,2,middle age
+934,CUST934,Male,30,Beauty,1,500,500,2023-07-25,7,middle age
+935,CUST935,Female,34,Beauty,1,50,50,2023-09-09,9,middle age
+936,CUST936,Male,57,Beauty,4,50,200,2023-02-07,2,old
+937,CUST937,Female,62,Beauty,1,500,500,2023-10-23,10,old
+938,CUST938,Male,49,Clothing,4,50,200,2023-11-19,11,old
+939,CUST939,Female,46,Electronics,1,300,300,2023-12-18,12,old
+940,CUST940,Female,20,Electronics,1,30,30,2023-01-28,1,young
+941,CUST941,Female,57,Clothing,2,25,50,2023-03-19,3,old
+942,CUST942,Male,51,Clothing,3,500,1500,2023-03-18,3,old
+943,CUST943,Female,57,Clothing,4,300,1200,2023-10-16,10,old
+944,CUST944,Male,44,Clothing,2,25,50,2023-06-05,6,old
+945,CUST945,Male,30,Beauty,1,25,25,2023-02-13,2,middle age
+946,CUST946,Male,62,Electronics,4,500,2000,2023-05-08,5,old
+947,CUST947,Male,50,Beauty,1,300,300,2023-03-02,3,old
+948,CUST948,Female,23,Electronics,3,25,75,2023-10-13,10,middle age
+949,CUST949,Female,41,Electronics,2,25,50,2023-08-02,8,old
+950,CUST950,Male,36,Clothing,3,300,900,2023-11-07,11,middle age
+951,CUST951,Male,33,Beauty,2,50,100,2023-11-02,11,middle age
+952,CUST952,Female,57,Clothing,1,25,25,2023-11-13,11,old
+953,CUST953,Male,45,Beauty,3,30,90,2023-04-26,4,old
+954,CUST954,Female,50,Electronics,3,300,900,2023-09-25,9,old
+955,CUST955,Male,58,Clothing,1,25,25,2023-07-14,7,old
+956,CUST956,Male,30,Clothing,3,500,1500,2023-08-19,8,middle age
+957,CUST957,Female,60,Electronics,4,30,120,2023-08-15,8,old
+958,CUST958,Male,62,Electronics,2,25,50,2023-06-02,6,old
+959,CUST959,Female,42,Electronics,2,30,60,2023-10-29,10,old
+960,CUST960,Male,59,Clothing,2,30,60,2023-08-08,8,old
+961,CUST961,Male,53,Beauty,4,50,200,2023-06-06,6,old
+962,CUST962,Male,44,Clothing,2,30,60,2023-10-19,10,old
+963,CUST963,Female,55,Beauty,1,50,50,2023-11-14,11,old
+964,CUST964,Male,24,Clothing,3,300,900,2023-01-31,1,middle age
+965,CUST965,Male,22,Clothing,4,50,200,2023-11-09,11,middle age
+966,CUST966,Male,60,Electronics,2,500,1000,2023-02-20,2,old
+967,CUST967,Male,62,Beauty,1,25,25,2023-04-17,4,old
+968,CUST968,Female,48,Clothing,3,300,900,2023-11-17,11,old
+969,CUST969,Female,40,Clothing,3,300,900,2023-04-19,4,middle age
+970,CUST970,Male,59,Electronics,4,500,2000,2023-05-16,5,old
+971,CUST971,Female,27,Electronics,4,50,200,2023-12-05,12,middle age
+972,CUST972,Male,49,Beauty,4,25,100,2023-02-11,2,old
+973,CUST973,Male,60,Clothing,1,50,50,2023-03-22,3,old
+974,CUST974,Male,47,Beauty,1,30,30,2023-05-03,5,old
+975,CUST975,Female,56,Clothing,4,50,200,2023-03-30,3,old
+976,CUST976,Female,48,Beauty,2,300,600,2023-10-10,10,old
+977,CUST977,Female,35,Electronics,3,25,75,2023-02-08,2,middle age
+978,CUST978,Female,53,Clothing,3,50,150,2023-03-22,3,old
+979,CUST979,Female,19,Beauty,1,25,25,2023-01-02,1,young
+980,CUST980,Female,31,Electronics,3,25,75,2023-07-29,7,middle age
+981,CUST981,Female,30,Electronics,2,30,60,2023-08-19,8,middle age
+982,CUST982,Female,46,Beauty,3,30,90,2023-12-19,12,old
+983,CUST983,Female,29,Clothing,1,300,300,2023-11-01,11,middle age
+984,CUST984,Male,56,Clothing,1,500,500,2023-08-29,8,old
+985,CUST985,Female,19,Electronics,2,25,50,2023-05-30,5,young
+986,CUST986,Female,49,Clothing,2,500,1000,2023-01-17,1,old
+987,CUST987,Female,30,Clothing,3,300,900,2023-04-29,4,middle age
+988,CUST988,Female,63,Clothing,3,25,75,2023-05-28,5,old
+989,CUST989,Female,44,Electronics,1,25,25,2023-12-28,12,old
+990,CUST990,Female,58,Beauty,2,500,1000,2023-05-25,5,old
+991,CUST991,Female,34,Clothing,2,50,100,2023-12-26,12,middle age
+992,CUST992,Female,57,Electronics,2,30,60,2023-08-21,8,old
+993,CUST993,Female,48,Electronics,3,50,150,2023-02-06,2,old
+994,CUST994,Female,51,Beauty,2,500,1000,2023-12-18,12,old
+995,CUST995,Female,41,Clothing,1,30,30,2023-04-30,4,old
+996,CUST996,Male,62,Clothing,1,50,50,2023-05-16,5,old
+997,CUST997,Male,52,Beauty,3,30,90,2023-11-17,11,old
+998,CUST998,Female,23,Beauty,4,25,100,2023-10-29,10,middle age
+999,CUST999,Female,36,Electronics,3,50,150,2023-12-05,12,middle age
+1000,CUST1000,Male,47,Electronics,4,30,120,2023-04-12,4,old
